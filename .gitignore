@@ -1,0 +1,62 @@
+# =========================
+# Python / Virtual Env
+# =========================
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Training Artifacts
+# =========================
+checkpoints/
+loss_history.csv
+*.pt
+*.pth
+scripts/
+dailydialog.zip
+
+# =========================
+# Large datasets (DO NOT COMMIT)
+# =========================
+
+data/raw/
+data/processed/
+pile_data/
+*.zip
+*.tar
+*.gz
+
+
+# =========================
+# Tokenizer artifacts
+# =========================
+tokenizer/*.model
+tokenizer/*.vocab
+tokenizer/*.json
+
+# =========================
+# Logs / plots
+# =========================
+logs/
+plots/
+*.png
+*.jpg
+
+# =========================
+# Cache / temp
+# =========================
+.cache/
+tmp/
